@@ -129,10 +129,6 @@ form {
     text-align: left;
 }
 
-.auth-form {
-    width: 50%;
-}
-
 label {
     display: block;
     margin-top: 10px;
