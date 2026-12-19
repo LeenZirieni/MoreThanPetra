@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -24,30 +25,44 @@
             <a href="signup.html">Sign Up</a>
         </nav>
     </header>
+
     <main>
         <h2>Contact Us</h2>
+
         <p>Have a question about visiting Jordan or one of the destinations on our website? Send us a message and tell
             us what information you need.</p>
+
         <p>You can ask us about places to visit, travel ideas, the information shown on the website or how to start
             planning your trip. Please include the destination name in your message if your question is about a specific
             place.</p>
-        <form id="contactForm">
-            <label for="name">Your Name</label>
-            <input type="text" id="name" name="name" placeholder="Your Name" required>
-            <label for="email">Your Email</label>
-            <input type="email" id="email" name="email" placeholder="Your Email" required>
-            <label for="message">Your Message</label>
-            <textarea id="message" name="message" placeholder="Write your message" required></textarea>
+
+        <form id="contactForm" onsubmit="return validateContact()">
+
+            <label>Your Name</label>
+            <input type="text" id="contactName" name="name" placeholder="Your Name">
+
+            <label>Your Email</label>
+            <input type="email" id="contactEmail" name="email" placeholder="Your Email">
+
+            <label>Your Message</label>
+            <textarea id="contactMessage" name="message" placeholder="Write your message"></textarea>
+
             <button type="submit">Send Message</button>
+
+            <p id="messageResult"></p>
+
         </form>
-        <p></p>
+
         <p><strong>Helpful tip:</strong> A clear message helps us understand your question. You can mention the place
             you are interested in and the type of information you are looking for.</p>
     </main>
+
     <footer>
-        <p>More Than Petra </p>
+        <p>More Than Petra</p>
         <p>Discover More, Explore Jordan!</p>
     </footer>
-</body>
 
+    <script src="auth.js"></script>
+
+</body>
 </html>

@@ -1,4 +1,30 @@
 
+// Contact Us
+function validateContact() {
+
+    var name = document.getElementById("contactName").value;
+    var email = document.getElementById("contactEmail").value;
+    var message = document.getElementById("contactMessage").value;
+
+    if (name == "" || email == "" || message == "") {
+
+        document.getElementById("messageResult").innerHTML =
+        "Please fill in all fields.";
+
+        return false;
+    }
+
+    else {
+
+        document.getElementById("messageResult").innerHTML =
+        "Your message has been submitted successfully.";
+
+        return false;
+    }
+}
+
+// Login
+
 function validateLogin() {
 
     var email = document.getElementById("email").value;
